@@ -1,0 +1,10 @@
+pandas==2.*
+numpy==1.*
+scikit-learn
+xgboost
+prophet
+mlflow
+streamlit
+matplotlib
+seaborn
+jupyter

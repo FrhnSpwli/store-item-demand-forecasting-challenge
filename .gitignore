@@ -1,0 +1,7 @@
+output/
+src/__pycache__/
+report.txt
+data/
+mlruns/
+.ipynb_checkpoints/
+__pycache__/
